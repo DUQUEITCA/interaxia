@@ -1,0 +1,80 @@
+# ── Entornos virtuales ────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Variables de entorno y secretos ──────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ── Django ────────────────────────────────────────────────
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Archivos subidos por usuarios (KnowledgeDocument.file, PDFs, etc.)
+media/knowledge_docs/
+
+# ── Migraciones (opcional — normalmente SÍ se versionan) ──
+# Descomenta solo si tu equipo decide no versionarlas:
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# ── Base vectorial (ChromaDB) ────────────────────────────
+chroma_data/
+*.sqlite3
+
+# ── Celery ────────────────────────────────────────────────
+celerybeat-schedule
+celerybeat.pid
+
+# ── Docker ────────────────────────────────────────────────
+# (los volúmenes de Postgres/Redis viven dentro de Docker, no en el repo,
+# pero por si acaso alguien monta datos locales)
+postgres_data/
+redis_data/
+
+# ── Editores / IDE ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Sistema operativo ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Coverage / testing ────────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/

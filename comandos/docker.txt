@@ -1,0 +1,23 @@
+docker --version
+docker compose version
+docker ps
+docker run hello-world
+docker-compose up -d
+
+
+-- Ejecutar PostreSQL desde docker
+-- sin docker
+-- python manage.py dbshell
+-- con docker
+docker compose exec db psql -U interaxia_user -d interaxia
+docker compose exec db psql -U postgres -d interaxia
+\q
+
+
+Meta Developers.
+
+https://developers.facebook.com/apps/
+
+
+
+
